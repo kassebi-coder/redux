@@ -1,0 +1,102 @@
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  background-color: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.task:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.task-done {
+  background-color: #f8fafc;
+}
+
+.task-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.task-checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: #3b82f6;
+}
+
+.task-description {
+  font-size: 16px;
+  color: #1e293b;
+}
+
+.task-description-done {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.task-edit-input {
+  flex: 1;
+  padding: 8px 12px;
+  font-size: 16px;
+  border: 2px solid #3b82f6;
+  border-radius: 6px;
+  outline: none;
+}
+
+.task-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.task-button {
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.task-button-edit {
+  color: #3b82f6;
+  background-color: #eff6ff;
+}
+
+.task-button-edit:hover {
+  background-color: #dbeafe;
+}
+
+.task-button-delete {
+  color: #ef4444;
+  background-color: #fef2f2;
+}
+
+.task-button-delete:hover {
+  background-color: #fee2e2;
+}
+
+.task-button-save {
+  color: white;
+  background-color: #22c55e;
+}
+
+.task-button-save:hover {
+  background-color: #16a34a;
+}
+
+.task-button-cancel {
+  color: #64748b;
+  background-color: #f1f5f9;
+}
+
+.task-button-cancel:hover {
+  background-color: #e2e8f0;
+}
